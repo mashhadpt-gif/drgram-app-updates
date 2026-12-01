@@ -1,9 +1,9 @@
 {
-  "version": "5.88",
-  "code": 129,
-  "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.88/LuxGram-v5.88-universal-release.apk",
-  "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.88-universal-release.apk",
-  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.88/LuxGram-v5.88-arm64-release.apk",
-  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.88-arm64-release.apk",
-  "notes": "نسخهٔ ۵٫۸۸ — سه قابلیت تازه + رفع کرش:\n🔎 جستجو با شمارهٔ همراه: پروفایل صاحب شماره بدون افزودن به مخاطبین\n🔌 کلید قطع/وصل تونل روی ویجت پروکسی + ویجت جدید نخوانده‌ها\n🎨 استودیوی تم: اسلایدر رنگ دلخواه با پیش‌نمایش زنده + خروجی .luxtheme"
+  "version": "5.89",
+  "code": 130,
+  "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.89/LuxGram-v5.89-universal-release.apk",
+  "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.89-universal-release.apk",
+  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.89/LuxGram-v5.89-arm64-release.apk",
+  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.89-arm64-release.apk",
+  "notes": "نسخهٔ ۵٫۸۹ — بازسازی روی هستهٔ ۱۳٫۴ تلگرام + درخواست‌های شما:\n🗂 تب تازهٔ «مدیریت» — گروه‌ها و کانال‌هایی که مالک یا ادمینشان هستی یک‌جا\n📶 آپدیت خودکار روی اینترنت موبایل هم کار می‌کند\n🛡 فضای دوم امنیتی حالا دقیقاً شبیه خود تلگرام است\n🎙 تبدیل متن به ویس تقویت شد + انتخاب هوشمند صدای فارسی"
 }
