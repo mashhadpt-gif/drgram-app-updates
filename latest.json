@@ -1,9 +1,9 @@
 {
-  "version": "5.90",
-  "code": 131,
-  "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.90/LuxGram-v5.90-universal-release.apk",
-  "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.90-universal-release.apk",
-  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.90/LuxGram-v5.90-arm64-release.apk",
-  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.90-arm64-release.apk",
-  "notes": "نسخهٔ ۵٫۹۰ — رفع مشکل ارسال ویس در «تبدیل متن به ویس»:\n🎙 پیام‌های متنی حالا واقعاً به ویس تبدیل و ارسال می‌شوند (رفع خطای «پیوست فایل پشتیبانی نمی‌شود»)\n🛠 انتخاب هوشمندتر صدای فارسی + پایداری بیشتر کدک ضبط\n⚙️ به‌روزرسانی بر پایهٔ هستهٔ ۱۳٫۴ تلگرام"
+  "version": "5.91",
+  "code": 132,
+  "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.91/LuxGram-v5.91-universal-release.apk",
+  "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.91-universal-release.apk",
+  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.91/LuxGram-v5.91-arm64-release.apk",
+  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.91-arm64-release.apk",
+  "notes": "نسخهٔ ۵٫۹۱ — اکسپلور جدید:\n🧭 تب پایین «اخبار» شد «اکسپلور»: رسانه‌گرید کانال‌های عضو + خوراک «برای شما»\n🏷 فیلتر موضوعی، سگمنت «عضویت‌ها | برای شما»، ذخیرهٔ سریع پست در پیام‌های ذخیره‌شده\n📰 کارت روزنامهٔ روز + نوار خبر فوری کانال‌های تأییدشده\n🚫 نه به این پست / پنهان‌کردن کانال / کمتر از این کانال (۷ روز)\n⚡ بازشدن لینک خبری با Instant View و عضویت از خود کارت"
 }
