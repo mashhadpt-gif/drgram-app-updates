@@ -1,9 +1,9 @@
 {
-  "version": "5.93",
-  "code": 134,
-  "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.93/LuxGram-v5.93-universal-release.apk",
-  "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.93-universal-release.apk",
-  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.93/LuxGram-v5.93-arm64-release.apk",
-  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.93-arm64-release.apk",
-  "notes": "نسخهٔ ۵٫۹۳ — ارتقای هستهٔ تلگرام به ۱۳٫۴٫۶:\n⚡ دیتابیس محلی بازطراحی شد — باز شدن چت‌ها و پیام‌ها بسیار سریع‌تر\n🎙 تبدیل گفتار به متن روی خود دستگاه + زیرنویس زندهٔ تماس‌ها و ویدیوها\n🎫 پشتیبانی کارت‌های کیف پول pkpass. + گالری سریع‌تر\n✨ پاپ‌آپ «چه خبر» کاملاً بازطراحی شد — کارت تیرهٔ تمیز با نشان نسخه و ردیف‌های تیک/لوزی"
+  "version": "5.99",
+  "code": 140,
+  "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.99/LuxGram-v5.99-universal-release.apk",
+  "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.99-universal-release.apk",
+  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.99/LuxGram-v5.99-arm64-release.apk",
+  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.99-arm64-release.apk",
+  "notes": "نسخهٔ ۵٫۹۹ — اکسپلور فقط لوکس‌گرام + دید کامل روی سلامت استارتاپ:\n✨ اکسپلور تازه: پیل شیشه‌ای «✦ اکسپلور لوکس‌گرام» + دکمه‌های گرد تنظیمات و باز/بسته — دیگر هیچ‌چیز روی هم نمی‌افتد\n🔍 کادر جست‌وجو کاملاً گرد و شیشه‌ای + فیلترها هم‌رنگ برند؛ فید «برای شما» موقتاً کنار گذاشته شد تا با کیفیت کامل برگردد\n🛡 گزارشگر کرش حالا ۴۰۰ خط آخر logcat سامانه را ضمیمه گزارش می‌کند تا عامل هر خروج ناگهانی با نام ثبت شود\n⚙ تنظیمات اکسپلور به ردیف بالای صفحه منتقل شد — زیر گزینه‌ها دیگر جایی ندارد"
 }
