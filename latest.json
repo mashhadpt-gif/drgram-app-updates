@@ -1,9 +1,9 @@
 {
-  "version": "5.99",
-  "code": 140,
-  "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.99/LuxGram-v5.99-universal-release.apk",
-  "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.99-universal-release.apk",
-  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.99/LuxGram-v5.99-arm64-release.apk",
-  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.99-arm64-release.apk",
-  "notes": "نسخهٔ ۵٫۹۹ — اکسپلور فقط لوکس‌گرام + دید کامل روی سلامت استارتاپ:\n✨ اکسپلور تازه: پیل شیشه‌ای «✦ اکسپلور لوکس‌گرام» + دکمه‌های گرد تنظیمات و باز/بسته — دیگر هیچ‌چیز روی هم نمی‌افتد\n🔍 کادر جست‌وجو کاملاً گرد و شیشه‌ای + فیلترها هم‌رنگ برند؛ فید «برای شما» موقتاً کنار گذاشته شد تا با کیفیت کامل برگردد\n🛡 گزارشگر کرش حالا ۴۰۰ خط آخر logcat سامانه را ضمیمه گزارش می‌کند تا عامل هر خروج ناگهانی با نام ثبت شود\n⚙ تنظیمات اکسپلور به ردیف بالای صفحه منتقل شد — زیر گزینه‌ها دیگر جایی ندارد"
+  "version": "5.100",
+  "code": 141,
+  "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.100/LuxGram-v5.100-universal-release.apk",
+  "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.100-universal-release.apk",
+  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.100/LuxGram-v5.100-arm64-release.apk",
+  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.100-arm64-release.apk",
+  "notes": "نسخهٔ ۵٫۱۰۰ — سخت‌سازی امنیتی طبق ممیزی عمیق:\n🔒 آپدیت درون‌برنامه‌ای حالا امضای APK دانلودشده را با گواهی خود برنامه تطبیق می‌دهد — فایل دست‌کاری‌شده هرگز نصب نمی‌شود\n🧊 کد ورود گاوصندوق به PBKDF2 با salt تصادفی ارتقا یافت + قفل تدریجی پس از ۵ تلاش اشتباه — کدهای قدیمی بدون تغییر کار می‌کنند\n🛡 گزارش‌های کرش دیگر خودکار در Downloads کپی نمی‌شوند و اسنپ‌شات logcat فقط به پروسهٔ خود برنامه محدود شد\n🔑 رمزهای امضا از سورس حذف شد؛ امضا فقط از secrets محیطی CI می‌آید\n✨ انتشار نسخهٔ ۵٫۹۹ هم با گزارش‌های سامانهٔ جدید صادر شده بود"
 }
