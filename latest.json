@@ -1,1 +1,9 @@
-{"version": "6.0.0-alpha07", "code": 151, "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.100/LuxGram-v5.100-universal-release.apk", "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.100-universal-release.apk", "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v6.0.0-alpha07/LuxGram-v6.0.0-alpha07-arm64-release.apk", "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v6.0.0-alpha07-arm64-release.apk", "notes": "نسخهٔ ۶.۰.۰-alpha07 — ترجمه همه‌جا (Fix 160):\n🌍 آیتم «ترجمه» در منوی هر پیام حالا واقعاً کار می‌کند و روی همهٔ پیام‌ها هست — متن/کپشن/نظرسنجی\n🔁 تِاگل «ترجمهٔ خودکار این گفتگو» حالا کل چت را فوری ترجمه می‌کند و بعد از ری‌استارت می‌ماند\n⚙️ موتور گوگل برای اکانت‌های غیرپریمیوم — بدون خطای خاموش سرور؛ زبان مبدا auto\n⭐ دکمهٔ بالای چت تِاگل واقعی شد\nنکته: فعلاً فقط نسخهٔ arm64 عرضه شد؛ نسخهٔ universal همراه بیلد بعدی می‌آید."}
+{
+  "version": "6.0.0-alpha09",
+  "code": 153,
+  "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.100/LuxGram-v5.100-universal-release.apk",
+  "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.100-universal-release.apk",
+  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v6.0.0-alpha09/LuxGram-v6.0.0-alpha09-arm64-release.apk",
+  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v6.0.0-alpha09-arm64-release.apk",
+  "notes": "نسخهٔ ۶.۰.۰-alpha09 — پروکسی خودکار از بدو ورود:\n🔓 ورود بدون فیلترشکن از همان صفحهٔ لاگین\n🇮🇷 لیست اختصاصی ۲۴ پروکسی از سرور خودمان\n🧰 ۸ پروکسی منتخب داخل برنامه\n⚡ آزمون موازی ۱۶ کاندیدا"
+}
