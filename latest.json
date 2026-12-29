@@ -1,9 +1,9 @@
 {
-  "version": "6.0.0-alpha10",
-  "code": 154,
+  "version": "6.0.0-alpha11",
+  "code": 155,
   "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.100/LuxGram-v5.100-universal-release.apk",
   "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.100-universal-release.apk",
-  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v6.0.0-alpha10/LuxGram-v6.0.0-alpha10-arm64-release.apk",
-  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v6.0.0-alpha10-arm64-release.apk",
-  "notes": "نسخهٔ ۶.۰.۰-alpha10 — لینک مستقیم به همهٔ بخش‌ها:\n🔗 ۵۴ لینک ثابت برای تمام بخش‌های تنظیمات\n👋 نگه‌داشتن روی عنوان بخش = کپی لینک\n🧭 راهنمای کامل: appstore.novinagancy.ir/luxgram/guide.html\n✨ ورود بدون فیلترشکن با پروکسی خودکار از بدو ورود هم سر جایش است"
+  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v6.0.0-alpha11/LuxGram-v6.0.0-alpha11-arm64-release.apk",
+  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v6.0.0-alpha11-arm64-release.apk",
+  "notes": "نسخهٔ ۶.۰.۰-alpha11 — لینک‌های بومی tg://settings:\n🪄 tg://settings/نام‌بخش → مستقیم همان بخشِ لوکس‌گرام\n👋 نگه‌داشتن روی عنوان بخش = کپی لینک tg://settings\n🧭 راهنمای کامل: appstore.novinagancy.ir/luxgram/guide.html\n✨ ورود بدون فیلترشکن با پروکسی خودکار هم سر جایش است"
 }
