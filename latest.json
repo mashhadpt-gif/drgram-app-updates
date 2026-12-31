@@ -1,9 +1,9 @@
 {
-  "version": "6.0.0-alpha15",
-  "code": 159,
+  "version": "6.0.0-alpha14",
+  "code": 158,
   "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.100/LuxGram-v5.100-universal-release.apk",
   "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.100-universal-release.apk",
-  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v6.0.0-alpha15/LuxGram-v6.0.0-alpha15-arm64-release.apk",
-  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v6.0.0-alpha15-arm64-release.apk",
-  "notes": "نسخهٔ ۶.۰.۰-alpha15 — هستهٔ تلگرام 13.5.0:\n🌍 ترجمهٔ آفلاین متن و زیرنویس (۸۲ زبان، روی خود دستگاه)\n🎙 ویس با متنِ پیوست‌شده + ۵۷ زبان تازهٔ صدا به متن\n💬 حالت‌های نمایش Auto/Plain/Bubbles + ویدیو مسیج دوربین دوگانه و شکل‌های تازه\n⚠ اندروید ۶ به بالا (مثل تلگرام رسمی)\n✈️ راهنمای کامل قابلیت‌ها در کانال @DeRaCkTeam\n🌐 نسخهٔ وب راهنما: appstore.novinagancy.ir/luxgram/guide.html"
+  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v6.0.0-alpha14/LuxGram-v6.0.0-alpha14-arm64-release.apk",
+  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v6.0.0-alpha14-arm64-release.apk",
+  "notes": "نسخهٔ ۶.۰.۰-alpha14 — بنر تبلیغاتی تلگراف‌سبک اضافه شد:\n📣 نوار تبلیغ تپسل‌پلاس بالای لیست گفتگوها + تِاگل خاموش/روشن در ابزارها\n✈️ راهنمای کامل قابلیت‌ها در کانال @DeRaCkTeam\n🌐 نسخهٔ وب راهنما: appstore.novinagancy.ir/luxgram/guide.html\n✨ لینک‌های مستقیم بخش‌ها مثل قبل دقیق کار می‌کنند"
 }
