@@ -1,9 +1,9 @@
 {
-  "version": "6.0.0-alpha14",
-  "code": 158,
+  "version": "6.0.0-alpha16",
+  "code": 161,
   "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.100/LuxGram-v5.100-universal-release.apk",
   "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.100-universal-release.apk",
-  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v6.0.0-alpha14/LuxGram-v6.0.0-alpha14-arm64-release.apk",
-  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v6.0.0-alpha14-arm64-release.apk",
-  "notes": "نسخهٔ ۶.۰.۰-alpha14 — بنر تبلیغاتی تلگراف‌سبک اضافه شد:\n📣 نوار تبلیغ تپسل‌پلاس بالای لیست گفتگوها + تِاگل خاموش/روشن در ابزارها\n✈️ راهنمای کامل قابلیت‌ها در کانال @DeRaCkTeam\n🌐 نسخهٔ وب راهنما: appstore.novinagancy.ir/luxgram/guide.html\n✨ لینک‌های مستقیم بخش‌ها مثل قبل دقیق کار می‌کنند"
+  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v6.0.0-alpha16/LuxGram-v6.0.0-alpha16-arm64-release.apk",
+  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v6.0.0-alpha16-arm64-release.apk",
+  "notes": "نسخهٔ ۶.۰.۰-alpha16 — رفع کرش شروع برنامه (حلقهٔ کرش alpha15):\n🛠 پیش‌نمایش تم چت دیگر با تم‌های کش‌شدهٔ قدیمی برنامه را نمی‌اندازد (NPE صف تم)\n📲 بعد از هر کرش، گزارش کامل روی صفحه + ذخیره در دانلودها\n⚠ اندروید ۶ به بالا (مثل تلگرام رسمی)\n✈️ راهنمای کامل قابلیت‌ها در کانال @DeRaCkTeam\n🌐 نسخهٔ وب راهنما: appstore.novinagancy.ir/luxgram/guide.html"
 }
