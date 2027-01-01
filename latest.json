@@ -1,9 +1,9 @@
 {
-  "version": "6.0.0-alpha17",
-  "code": 162,
+  "version": "6.0.0-alpha18",
+  "code": 163,
   "url": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v5.100/LuxGram-v5.100-universal-release.apk",
   "mirror": "https://appstore.novinagancy.ir/downloads/LuxGram-v5.100-universal-release.apk",
-  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v6.0.0-alpha17/LuxGram-v6.0.0-alpha17-arm64-release.apk",
-  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v6.0.0-alpha17-arm64-release.apk",
-  "notes": "نسخهٔ ۶.۰.۰-alpha17 — آخرین تغییرات:\n✅ رفع مشکلات گزارش‌شده — کرش‌های هنگام باز شدن برنامه برطرف شد\n🧹 حذف ابزارهای فنی موقت — برنامه تمیزتر و سبک‌تر شد\n✨ «چه خبر» داخل برنامه برای این نسخه تازه شد — بعد از آپدیت، جزئیات کامل را می‌بینید\n⚠ اندروید ۶ به بالا (مثل تلگرام رسمی)\n✈️ راهنمای کامل قابلیت‌ها در کانال @DeRaCkTeam\n🌐 نسخهٔ وب راهنما: appstore.novinagancy.ir/luxgram/guide.html"
+  "url_arm64": "https://github.com/mashhadpt-gif/drgram-app-updates/releases/download/v6.0.0-alpha18/LuxGram-v6.0.0-alpha18-arm64-release.apk",
+  "mirror_arm64": "https://appstore.novinagancy.ir/downloads/LuxGram-v6.0.0-alpha18-arm64-release.apk",
+  "notes": "نسخهٔ ۶.۰.۰-alpha18 — آخرین تغییرات:\n👁 زیر پیام‌های خیلی طولانی «نمایش کامل پیام» دیده می‌شود — با یک لمس، کل متن باز می‌شود\n✨ «چه خبر» داخل برنامه برای این نسخه تازه شد — بعد از آپدیت، جزئیات را می‌بینید\n⚠ اندروید ۶ به بالا (مثل تلگرام رسمی)\n✈️ راهنمای کامل قابلیت‌ها در کانال @DeRaCkTeam\n🌐 نسخهٔ وب راهنما: appstore.novinagancy.ir/luxgram/guide.html"
 }
